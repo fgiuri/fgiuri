@@ -87,8 +87,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="stats"/>
-  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="top langs"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fgiuri&theme=tokyonight" alt="stats"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fgiuri&theme=tokyonight" alt="top langs"/>
 </p>
 
 <p align="center">
